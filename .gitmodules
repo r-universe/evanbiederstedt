@@ -17,3 +17,6 @@
 [submodule "gapmap"]
 	path = gapmap
 	url = https://github.com/evanbiederstedt/gapmap
+[submodule "scITD"]
+	path = scITD
+	url = https://github.com/cran/scITD
